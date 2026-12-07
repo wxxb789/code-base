@@ -126,7 +126,7 @@ services:
       # - DATABASE_URL=file:../data/wewe-rss.db
       - DATABASE_TYPE=sqlite
       # 服务接口请求授权码
-      - AUTH_CODE=wxxb789@wewe-rss-sqlite
+      - AUTH_CODE=${WEWE_RSS_AUTH_CODE:?set WEWE_RSS_AUTH_CODE}
       # 提取全文内容模式
       - FEED_MODE=fulltext
       # 定时更新订阅源Cron表达式
